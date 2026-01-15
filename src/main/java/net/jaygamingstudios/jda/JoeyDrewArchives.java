@@ -14,7 +14,5 @@ public class JoeyDrewArchives implements ModInitializer {
 	@Override
 	public void onInitialize() {
 
-
-		LOGGER.info("Hello Fabric world!");
 	}
 }
