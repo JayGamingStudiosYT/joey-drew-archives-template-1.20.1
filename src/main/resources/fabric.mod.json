@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "joey-drew-archives",
+	"version": "${version}",
+	"name": "Joey Drew Archives",
+	"description": "The dreams and creations of Joey Drew, brought to you by JayJay!",
+	"authors": [
+		"JayGamingStudios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/joey-drew-archives/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.jaygamingstudios.jda.JoeyDrewArchives"
+		],
+		"client": [
+			"net.jaygamingstudios.jda.JoeyDrewArchivesClient"
+		],
+		"fabric-datagen": [
+			"net.jaygamingstudios.jda.JoeyDrewArchivesDataGenerator"
+		]
+	},
+	"mixins": [
+		"joey-drew-archives.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
